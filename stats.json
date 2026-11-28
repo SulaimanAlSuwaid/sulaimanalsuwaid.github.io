@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-28T12:03Z",
- "total": 212,
- "last28": 212,
+ "updated": "2026-11-28T22:02Z",
+ "total": 213,
+ "last28": 213,
  "countries": [
   {
    "code": "SA",
@@ -21,7 +21,7 @@
   {
    "code": "DZ",
    "name": "Algeria",
-   "count": 4
+   "count": 5
   },
   {
    "code": "SY",
@@ -516,7 +516,7 @@
   {
    "id": "beacons.ai",
    "name": "beacons.ai",
-   "count": 83
+   "count": 84
   },
   {
    "id": "",
@@ -543,7 +543,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 190
+   "count": 191
   },
   {
    "id": "tablet",
