@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-29T04:18Z",
- "total": 215,
- "last28": 215,
+ "updated": "2026-11-29T09:09Z",
+ "total": 219,
+ "last28": 219,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 158
+   "count": 162
   },
   {
    "code": "EG",
@@ -463,17 +463,17 @@
   ],
   [
    "2026-11-29",
-   3
+   7
   ]
  ],
  "pages": [
   {
    "path": "/book/book-07",
-   "count": 13
+   "count": 14
   },
   {
    "path": "/book/book-06",
-   "count": 8
+   "count": 9
   },
   {
    "path": "/book/book-14",
@@ -516,12 +516,12 @@
   {
    "id": "beacons.ai",
    "name": "beacons.ai",
-   "count": 86
+   "count": 87
   },
   {
    "id": "",
    "name": "",
-   "count": 66
+   "count": 67
   },
   {
    "id": "t.co",
@@ -543,7 +543,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 193
+   "count": 197
   },
   {
    "id": "tablet",
