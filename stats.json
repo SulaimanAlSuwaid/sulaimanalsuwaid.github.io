@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-01T04:27Z",
- "total": 230,
- "last28": 230,
+ "updated": "2026-12-01T10:53Z",
+ "total": 231,
+ "last28": 231,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 173
+   "count": 174
   },
   {
    "code": "EG",
@@ -463,7 +463,7 @@
   ],
   [
    "2026-12-01",
-   2
+   3
   ]
  ],
  "pages": [
@@ -516,7 +516,7 @@
   {
    "id": "beacons.ai",
    "name": "beacons.ai",
-   "count": 92
+   "count": 93
   },
   {
    "id": "",
@@ -553,7 +553,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 16
+   "count": 17
   },
   {
    "id": "desktophd",
