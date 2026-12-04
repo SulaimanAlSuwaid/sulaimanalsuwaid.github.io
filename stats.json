@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T01:27Z",
- "total": 240,
- "last28": 240,
+ "updated": "2026-12-04T13:41Z",
+ "total": 242,
+ "last28": 242,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 183
+   "count": 185
   },
   {
    "code": "EG",
@@ -463,7 +463,7 @@
   ],
   [
    "2026-12-04",
-   0
+   2
   ]
  ],
  "pages": [
@@ -473,7 +473,7 @@
   },
   {
    "path": "/book/book-06",
-   "count": 9
+   "count": 10
   },
   {
    "path": "/book/book-14",
@@ -521,7 +521,7 @@
   {
    "id": "",
    "name": "",
-   "count": 79
+   "count": 80
   },
   {
    "id": "Google",
@@ -543,7 +543,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 217
+   "count": 219
   },
   {
    "id": "tablet",
