@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08T11:18Z",
- "total": 252,
- "last28": 252,
+ "updated": "2026-12-08T17:26Z",
+ "total": 253,
+ "last28": 253,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 195
+   "count": 196
   },
   {
    "code": "EG",
@@ -463,7 +463,7 @@
   ],
   [
    "2026-12-08",
-   2
+   3
   ]
  ],
  "pages": [
@@ -521,7 +521,7 @@
   {
    "id": "",
    "name": "",
-   "count": 85
+   "count": 86
   },
   {
    "id": "t.co",
@@ -543,7 +543,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 228
+   "count": 229
   },
   {
    "id": "tablet",
