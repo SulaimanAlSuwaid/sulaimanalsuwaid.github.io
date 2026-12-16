@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-16T04:24Z",
- "total": 277,
- "last28": 244,
+ "updated": "2026-12-16T16:04Z",
+ "total": 280,
+ "last28": 247,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 218
+   "count": 219
   },
   {
    "code": "EG",
@@ -27,6 +27,11 @@
    "code": "SY",
    "name": "Syria",
    "count": 4
+  },
+  {
+   "code": "GB",
+   "name": "United Kingdom",
+   "count": 2
   },
   {
    "code": "LY",
@@ -463,7 +468,7 @@
   ],
   [
    "2026-12-16",
-   0
+   3
   ]
  ],
  "pages": [
@@ -516,7 +521,7 @@
   {
    "id": "",
    "name": "",
-   "count": 102
+   "count": 105
   },
   {
    "id": "beacons.ai",
@@ -543,7 +548,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 251
+   "count": 254
   },
   {
    "id": "tablet",
