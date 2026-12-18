@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T01:31Z",
- "total": 282,
- "last28": 156,
+ "updated": "2026-12-18T08:25Z",
+ "total": 283,
+ "last28": 157,
  "countries": [
   {
    "code": "SA",
@@ -41,6 +41,11 @@
   {
    "code": "MA",
    "name": "Morocco",
+   "count": 2
+  },
+  {
+   "code": "SO",
+   "name": "Somalia",
    "count": 2
   },
   {
@@ -101,11 +106,6 @@
   {
    "code": "SD",
    "name": "Sudan",
-   "count": 1
-  },
-  {
-   "code": "SO",
-   "name": "Somalia",
    "count": 1
   }
  ],
@@ -468,7 +468,7 @@
   ],
   [
    "2026-12-18",
-   0
+   1
   ]
  ],
  "pages": [
@@ -521,7 +521,7 @@
   {
    "id": "",
    "name": "",
-   "count": 106
+   "count": 107
   },
   {
    "id": "beacons.ai",
@@ -548,7 +548,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 256
+   "count": 257
   },
   {
    "id": "tablet",
