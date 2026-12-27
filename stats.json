@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-27T00:54Z",
- "total": 298,
- "last28": 76,
+ "updated": "2026-12-27T15:25Z",
+ "total": 301,
+ "last28": 79,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 236
+   "count": 239
   },
   {
    "code": "EG",
@@ -468,7 +468,7 @@
   ],
   [
    "2026-12-27",
-   0
+   3
   ]
  ],
  "pages": [
@@ -521,7 +521,7 @@
   {
    "id": "",
    "name": "",
-   "count": 121
+   "count": 123
   },
   {
    "id": "beacons.ai",
@@ -529,14 +529,14 @@
    "count": 104
   },
   {
-   "id": "t.co",
-   "name": "t.co",
+   "id": "Google",
+   "name": "Google",
    "count": 4
   },
   {
-   "id": "Google",
-   "name": "Google",
-   "count": 3
+   "id": "t.co",
+   "name": "t.co",
+   "count": 4
   },
   {
    "id": "www.facebook.com",
@@ -548,7 +548,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 272
+   "count": 273
   },
   {
    "id": "tablet",
@@ -558,7 +558,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 20
+   "count": 22
   },
   {
    "id": "desktophd",
