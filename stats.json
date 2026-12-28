@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-27T20:44Z",
- "total": 302,
- "last28": 80,
+ "updated": "2026-12-28T01:17Z",
+ "total": 303,
+ "last28": 75,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 240
+   "count": 241
   },
   {
    "code": "EG",
@@ -110,10 +110,6 @@
   }
  ],
  "daily": [
-  [
-   "2026-09-29",
-   0
-  ],
   [
    "2026-09-30",
    0
@@ -469,6 +465,10 @@
   [
    "2026-12-27",
    4
+  ],
+  [
+   "2026-12-28",
+   1
   ]
  ],
  "pages": [
@@ -529,13 +529,13 @@
    "count": 104
   },
   {
-   "id": "Google",
-   "name": "Google",
-   "count": 4
-  },
-  {
    "id": "t.co",
    "name": "t.co",
+   "count": 5
+  },
+  {
+   "id": "Google",
+   "name": "Google",
    "count": 4
   },
   {
@@ -548,7 +548,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 274
+   "count": 275
   },
   {
    "id": "tablet",
