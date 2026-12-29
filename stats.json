@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-29T12:44Z",
- "total": 306,
- "last28": 73,
+ "updated": "2026-12-29T20:49Z",
+ "total": 309,
+ "last28": 76,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 244
+   "count": 246
   },
   {
    "code": "EG",
@@ -61,6 +61,11 @@
   {
    "code": "DE",
    "name": "Germany",
+   "count": 1
+  },
+  {
+   "code": "ID",
+   "name": "Indonesia",
    "count": 1
   },
   {
@@ -468,13 +473,13 @@
   ],
   [
    "2026-12-29",
-   2
+   5
   ]
  ],
  "pages": [
   {
    "path": "/book/book-07",
-   "count": 14
+   "count": 15
   },
   {
    "path": "/book/book-06",
@@ -521,12 +526,12 @@
   {
    "id": "",
    "name": "",
-   "count": 127
+   "count": 128
   },
   {
    "id": "beacons.ai",
    "name": "beacons.ai",
-   "count": 104
+   "count": 105
   },
   {
    "id": "t.co",
@@ -548,7 +553,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 278
+   "count": 281
   },
   {
    "id": "tablet",
